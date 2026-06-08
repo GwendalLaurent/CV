@@ -76,6 +76,10 @@
   \vspace{0.45em}%
 }
 
+\newcommand{\experiencecategory}[1]{%
+  \item[]\vspace{0.35em}\hspace*{-0.65em}{\normalsize\textcolor{Accent}{\textbf{#1}}}\vspace{-0.12em}
+}
+
 \newcommand{\daterow}[2]{%
   \textcolor{Muted}{\small\mbox{#1}} & #2 \\
   [1.35em]
@@ -187,29 +191,35 @@
 \vspace{0.45em}
 {\small
   \tr
-        {\begin{itemize}[leftmargin=1.2em,itemsep=0.35em,topsep=0.05em,parsep=0pt]
+        {\begin{itemize}[leftmargin=1.85em,labelsep=0.5em,itemsep=0.35em,topsep=0.05em,parsep=0pt]
+          \experiencecategory{Backend \& Plattform}
           \item Entwicklung und Wartung von \textbf{REST-APIs} f\"ur Backendsysteme zur Unterst\"utzung der Ger\"ateinfrastruktur.
           \item Mitgestaltung eines \textbf{Queue getriebenen Over-the-Air (OTA) Update Systems} f\"ur tausende in Deutschland eingesetzte Ger\"ate.
+          \item Erstellung und Wartung von \textbf{Erlang-Testsuiten} mit \textbf{Common Test} f\"ur Backend- und Tooling-Komponenten.
+          \item Wartung von \textbf{CI/CD-Pipelines} mit \textbf{GitHub Actions} und \textbf{Jenkins-Pipelines}.
+          \experiencecategory{Embedded Systems}
           \item Optimierung eines \textbf{RTEMS Embedded Stacks}: Anpassungen an Bootloader und BSP zur Verlagerung von \textbf{Bin\"ardateien der Erlang Runtime} in den internen SRAM des STM32U5 und zur Reduzierung des Speicherbedarfs.
           \item Weiterentwicklung des \textbf{DW1000 \mbox{Ultra-Wideband} Transceiver Treibers} aus meiner Masterarbeit und Prototyp einer \textbf{\mbox{IEEE~802.15.4} MAC Teilschicht} f\"ur die GRiSP-Plattform.
-          \item Erstellung und Wartung von \textbf{Erlang-Testsuiten} mit \textbf{Common Test} f\"ur Backend- und Tooling-Komponenten.
+          \item T\"atigkeit als Tutor und technischer Berater f\"ur eine Masterarbeit zur Implementierung von \textbf{6LoWPAN f\"ur GRiSP \"uber UWB}.
+          \experiencecategory{Tooling, Open Source \& Supply Chain Security}
           \item Erstellung von Dockerfiles und Container Images f\"ur \textbf{statische und dynamische Analyse} im \textbf{EU Horizon Projekt Rescale zur Supply Chain Security}.
           \item Beitrag von Verbesserungen zu \textbf{rebar\_sbom}, einem Open-Source-\textbf{rebar3-Plugin} zur Erstellung von \textbf{CycloneDX SBOMs} f\"ur Erlang-Projekte.
           \item Mitarbeit an \textbf{rebar4}, einem Major-Update des Erlang-Build-Tools rebar, durch Entfernung externer Abh\"angigkeiten.
-          \item Wartung von \textbf{CI/CD-Pipelines} mit \textbf{GitHub und Jenkins}.
-          \item T\"atigkeit als Tutor und technischer Berater f\"ur eine Masterarbeit zur Implementierung von \textbf{6LoWPAN f\"ur GRiSP \"uber UWB}.
         \end{itemize}}
-        {\begin{itemize}[leftmargin=1.2em,itemsep=0.35em,topsep=0.05em,parsep=0pt]
+        {\begin{itemize}[leftmargin=1.85em,labelsep=0.5em,itemsep=0.35em,topsep=0.05em,parsep=0pt]
+          \experiencecategory{Backend \& Platform}
           \item Built and maintained \textbf{REST APIs} for backend systems supporting deployed device infrastructure.
           \item Co-designed a \textbf{queue driven Over-the-Air (OTA) update system} for thousands of devices deployed across Germany.
+          \item Wrote and maintained \textbf{Erlang test suites} using \textbf{Common Test} for backend and tooling components.
+          \item Maintained \textbf{CI/CD pipelines} with \textbf{GitHub Actions} and \textbf{Jenkins pipelines}.
+          \experiencecategory{Embedded Systems}
           \item Optimized an \textbf{RTEMS embedded stack} by modifying bootloader and BSP components to relocate \textbf{Erlang runtime binaries} to STM32U5 internal SRAM and reduce memory usage.
           \item Improved the \textbf{DW1000 \mbox{Ultra-Wideband} transceiver driver} from my master's thesis and prototyped an \textbf{\mbox{IEEE~802.15.4} MAC sublayer} for the GRiSP platform.
-          \item Wrote and maintained \textbf{Erlang test suites} using \textbf{Common Test} for backend and tooling components.
+          \item Acted as tutor and technical advisor for a master's thesis on implementing \textbf{6LoWPAN for GRiSP using Ultra-Wideband}.
+          \experiencecategory{Tooling, Open Source \& Supply Chain Security}
           \item Created Dockerfiles and container images for \textbf{static and dynamic analysis} within the \textbf{EU Horizon Rescale supply-chain security project}.
           \item Contributed improvements to \textbf{rebar\_sbom}, an open-source \textbf{rebar3 plugin} for generating \textbf{CycloneDX SBOMs} for Erlang projects.
           \item Contributed to \textbf{rebar4}, a major update of the Erlang build tool rebar, by removing external dependencies.
-          \item Maintained \textbf{CI/CD pipelines} with \textbf{GitHub and Jenkins}.
-          \item Acted as tutor and technical advisor for a master's thesis on implementing \textbf{6LoWPAN for GRiSP using Ultra-Wideband}.
         \end{itemize}}
 }
 
@@ -234,28 +244,27 @@
 \end{tabularx}
 
 \sectiontitle{\tr{Publikationen}{Publications}}
-\begin{tabularx}{\linewidth}{@{}p{0.2\linewidth}@{\hspace{1.1em}}X@{}}
-  \daterow
-    {2023}
-    {\eduentry
-      {\textit{Ultra-Wideband for Internet of Things}}
-      {Master thesis (UCLouvain)}
-      {\tr
-        {Durchgef\"uhrt in Zusammenarbeit mit Dipl.\ Phys.\ Peer Stritzinger GmbH\par
-        \begin{itemize}[leftmargin=1.2em,itemsep=0.15em,topsep=0.2em,parsep=0pt]
-          \item Entwicklung eines Treibers f\"ur den DW1000 auf der GRiSP-Plattform.
-          \item Umsetzung von Two-Way-Ranging mit dem DW1000.
-          \item Erg\"anzung eines Prototyps der MAC-Teilschicht des \mbox{IEEE-802.15.4}-Standards.
-        \end{itemize}
-        Ausgezeichnet als beste Masterarbeit in kritischen eingebetteten Systemen}
-        {Conducted in collaboration with Dipl.\ Phys.\ Peer Stritzinger GmbH\par
-        \begin{itemize}[leftmargin=1.2em,itemsep=0.15em,topsep=0.2em,parsep=0pt]
-          \item Developed a driver for the DW1000 for the GRiSP platform.
-          \item Performed two-way ranging using the DW1000.
-          \item Added a prototype of the MAC sublayer of the \mbox{IEEE~802.15.4} standard.
-        \end{itemize}
-        Awarded best master thesis in critical embedded systems}}}
-\end{tabularx}
+{\textcolor{Muted}{\small\mbox{2023}}\hspace{0.9em}\textbf{\textit{Ultra-Wideband for Internet of Things}}}\par
+\vspace{0.25em}
+{\color{Accent}Master thesis (UCLouvain)}\par
+\vspace{0.35em}
+{\small
+  \tr
+    {Durchgef\"uhrt in Zusammenarbeit mit Dipl.\ Phys.\ Peer Stritzinger GmbH\par
+    \begin{itemize}[leftmargin=1.85em,labelsep=0.5em,itemsep=0.15em,topsep=0.2em,parsep=0pt]
+      \item Entwicklung eines Treibers f\"ur den DW1000 auf der GRiSP-Plattform.
+      \item Umsetzung von Two-Way-Ranging mit dem DW1000.
+      \item Erg\"anzung eines Prototyps der MAC-Teilschicht des \mbox{IEEE-802.15.4}-Standards.
+    \end{itemize}
+    Ausgezeichnet als beste Masterarbeit in kritischen eingebetteten Systemen}
+    {Conducted in collaboration with Dipl.\ Phys.\ Peer Stritzinger GmbH\par
+    \begin{itemize}[leftmargin=1.85em,labelsep=0.5em,itemsep=0.15em,topsep=0.2em,parsep=0pt]
+      \item Developed a driver for the DW1000 for the GRiSP platform.
+      \item Performed two-way ranging using the DW1000.
+      \item Added a prototype of the MAC sublayer of the \mbox{IEEE~802.15.4} standard.
+    \end{itemize}
+    Awarded best master thesis in critical embedded systems}
+}
 
 \end{paracol}
 
