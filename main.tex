@@ -131,7 +131,7 @@
 \colorbox{SidebarBg}{\parbox[t][\dimexpr\textheight-2\fboxsep\relax][t]{\dimexpr\linewidth-2\fboxsep\relax}{%
 {\fontsize{19}{22}\selectfont\bfseries \mbox{\cvname}}\par
 \vspace{0.2em}
-{\normalsize\color{Accent}\tr{Softwareentwickler}{Software Developer}}\par
+{\normalsize\color{Accent}\tr{Embedded- \& Systemsoftwareentwickler}{Embedded \& Systems Software Developer}}\par
 \vspace{0.4em}
 
 \sidebartitle{\tr{Kontakt}{Contact}}
@@ -169,14 +169,14 @@
   \textbf{\tr{Programmiersprachen}{Programming Languages}}\par
   Erlang, Python, C, Java\par
   \vspace{0.35em}
+  \textbf{\tr{Embedded \& Funktechnik}{Embedded \& Wireless}}\par
+  \tr{RTEMS, DW1000, SPI, I2C, \mbox{ARM Cortex-M33 / STM32U5}, \mbox{Memory Protection Unit (MPU)}, Ultra-Wideband (UWB), \mbox{IEEE~802.15.4}}{RTEMS, DW1000, SPI, I2C, \mbox{ARM Cortex-M33 / STM32U5}, \mbox{Memory Protection Unit (MPU)}, Ultra-Wideband (UWB), \mbox{IEEE~802.15.4}}\par
+  \vspace{0.35em}
   \textbf{\tr{Backend \& Systeme}{Backend \& Systems}}\par
   \tr{REST-APIs, WebSockets, OpenAPI, Verteilte Systeme}{REST APIs, WebSockets, OpenAPI, Distributed Systems}\par
   \vspace{0.35em}
   \textbf{\tr{DevOps, Testing \& Tooling}{DevOps, Testing \& Tooling}}\par
   \tr{Docker, CI/CD, Git, Linux, Jenkins, GitHub Actions, Common Test, \mbox{LaTeX}, CycloneDX / SBOM}{Docker, CI/CD, Git, Linux, Jenkins, GitHub Actions, Common Test, \mbox{LaTeX}, CycloneDX / SBOM}\par
-  \vspace{0.35em}
-  \textbf{\tr{Embedded \& Funktechnik}{Embedded \& Wireless}}\par
-  \tr{RTEMS, DW1000, SPI, I2C, \mbox{ARM Cortex-M33 / STM32U5}, \mbox{Memory Protection Unit (MPU)}, Ultra-Wideband (UWB), \mbox{IEEE~802.15.4}}{RTEMS, DW1000, SPI, I2C, \mbox{ARM Cortex-M33 / STM32U5}, \mbox{Memory Protection Unit (MPU)}, Ultra-Wideband (UWB), \mbox{IEEE~802.15.4}}\par
   \vspace{0.5em}
 }
 
@@ -192,31 +192,31 @@
 {\small
   \tr
         {\begin{itemize}[leftmargin=1.55em,labelsep=0.45em,itemsep=0.35em,topsep=0.05em,parsep=0pt]
+          \experiencecategory{Embedded Systems}
+          \item Optimierung eines speicherbeschr\"ankten \textbf{RTEMS Embedded Stacks} auf \textbf{ARM Cortex-M33 / STM32U5}: Anpassungen an Bootloader und BSP zur Verlagerung von \textbf{Bin\"ardateien der Erlang Runtime} in den internen SRAM und zur Reduzierung des Speicherbedarfs.
+          \item Weiterentwicklung des \textbf{DW1000 \mbox{Ultra-Wideband} Transceiver Treibers} aus meiner Masterarbeit und Prototyp einer \textbf{\mbox{IEEE~802.15.4} MAC Teilschicht} f\"ur die GRiSP-Plattform.
+          \item Tutor und technischer Berater f\"ur eine Masterarbeit zu \textbf{6LoWPAN f\"ur GRiSP \"uber UWB}.
           \experiencecategory{Backend \& Plattform}
           \item Entwicklung und Wartung von \textbf{WebSockets und REST-APIs} f\"ur Backendsysteme zur Unterst\"utzung der Ger\"ateinfrastruktur.
           \item Mitgestaltung eines \textbf{Queue getriebenen Over-the-Air (OTA) Update Systems} f\"ur tausende in Deutschland eingesetzte Ger\"ate.
           \item Erstellung und Wartung von \textbf{Erlang-Testsuiten} mit \textbf{Common Test} f\"ur Backend- und Tooling-Komponenten.
           \item Wartung von \textbf{CI/CD-Pipelines} mit \textbf{GitHub Actions} und \textbf{Jenkins-Pipelines}.
-          \experiencecategory{Embedded Systems}
-          \item Optimierung eines \textbf{RTEMS Embedded Stacks}: Anpassungen an Bootloader und BSP zur Verlagerung von \textbf{Bin\"ardateien der Erlang Runtime} in den internen SRAM des STM32U5 und zur Reduzierung des Speicherbedarfs.
-          \item Weiterentwicklung des \textbf{DW1000 \mbox{Ultra-Wideband} Transceiver Treibers} aus meiner Masterarbeit und Prototyp einer \textbf{\mbox{IEEE~802.15.4} MAC Teilschicht} f\"ur die GRiSP-Plattform.
-          \item Tutor und technischer Berater f\"ur eine Masterarbeit zu \textbf{6LoWPAN f\"ur GRiSP \"uber UWB}.
-          \experiencecategory{Tooling, Open Source \& Supply Chain Security}
+          \experiencecategory{Build-, Test- \& Open-Source-Tooling}
           \item Erstellung von Dockerfiles und Container Images f\"ur \textbf{statische und dynamische Analyse} im \textbf{EU Horizon Projekt Rescale zur Supply Chain Security}.
           \item Verbesserungen an \textbf{rebar\_sbom}, einem Open-Source-\textbf{rebar3-Plugin} f\"ur \textbf{CycloneDX SBOMs} in Erlang-Projekten.
           \item Mitarbeit an \textbf{rebar4}, einem Major-Update des Erlang-Build-Tools rebar, durch Entfernung externer Abh\"angigkeiten.
         \end{itemize}}
         {\begin{itemize}[leftmargin=1.55em,labelsep=0.45em,itemsep=0.35em,topsep=0.05em,parsep=0pt]
+          \experiencecategory{Embedded Systems}
+          \item Optimized a memory-constrained \textbf{RTEMS embedded stack} on \textbf{ARM Cortex-M33 / STM32U5} by modifying bootloader and BSP components to relocate \textbf{Erlang runtime binaries} to internal SRAM and reduce memory usage.
+          \item Improved the \textbf{DW1000 \mbox{Ultra-Wideband} transceiver driver} from my master's thesis and prototyped an \textbf{\mbox{IEEE~802.15.4} MAC sublayer} for the GRiSP platform.
+          \item Acted as tutor and technical advisor for a master's thesis on \textbf{6LoWPAN for GRiSP using Ultra-Wideband}.
           \experiencecategory{Backend \& Platform}
           \item Built and maintained \textbf{WebSockets and REST APIs} for backend systems supporting deployed device infrastructure.
           \item Co-designed a \textbf{queue driven Over-the-Air (OTA) update system} for thousands of devices deployed across Germany.
           \item Wrote and maintained \textbf{Erlang test suites} using \textbf{Common Test} for backend and tooling components.
           \item Maintained \textbf{CI/CD pipelines} with \textbf{GitHub Actions} and \textbf{Jenkins pipelines}.
-          \experiencecategory{Embedded Systems}
-          \item Optimized an \textbf{RTEMS embedded stack} by modifying bootloader and BSP components to relocate \textbf{Erlang runtime binaries} to STM32U5 internal SRAM and reduce memory usage.
-          \item Improved the \textbf{DW1000 \mbox{Ultra-Wideband} transceiver driver} from my master's thesis and prototyped an \textbf{\mbox{IEEE~802.15.4} MAC sublayer} for the GRiSP platform.
-          \item Acted as tutor and technical advisor for a master's thesis on \textbf{6LoWPAN for GRiSP using Ultra-Wideband}.
-          \experiencecategory{Tooling, Open Source \& Supply Chain Security}
+          \experiencecategory{Build, Test \& Open Source Tooling}
           \item Created Dockerfiles and container images for \textbf{static and dynamic analysis} within the \textbf{EU Horizon Rescale supply-chain security project}.
           \item Contributed improvements to \textbf{rebar\_sbom}, an open-source \textbf{rebar3 plugin} for \textbf{CycloneDX SBOMs} in Erlang projects.
           \item Contributed to \textbf{rebar4}, a major update of the Erlang build tool rebar, by removing external dependencies.
