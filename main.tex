@@ -51,14 +51,14 @@
 \definecolor{PhotoBg}{HTML}{F5F7F8}
 
 \newcommand{\cvname}{Gwendal Laurent}
-\newcommand{\cvaddress}{Cottbus, Germany \textperiodcentered{} relocating to D\"usseldorf}
+\newcommand{\cvaddress}{D\"usseldorf\, Germany}
 \newcommand{\cvphone}{+32488039675}
 \newcommand{\cvemail}{gwendal.laurent226@gmail.com}
 \newcommand{\cvlinkedinurl}{https://linkedin.com/in/gwendal-laurent/}
 \newcommand{\cvlinkedintext}{linkedin.com/in/gwendal-laurent/}
 \newcommand{\cvgithuburl}{https://github.com/GwendalLaurent}
 \newcommand{\cvgithubtext}{github.com/GwendalLaurent}
-\newcommand{\cvlocation}{Cottbus, Germany \textperiodcentered{} relocating to D\"usseldorf}
+\newcommand{\cvlocation}{D\"usseldorf, Germany}
 
 \newcommand{\tr}[2]{%
   \ifcvenglish
@@ -150,13 +150,13 @@
   \tr{
     \begin{itemize}[leftmargin=1.2em,itemsep=0.2em,topsep=0.15em,parsep=0pt]
       \item \mbox{Franz\"osisch (Muttersprache)}
-      \item \mbox{Englisch (volle berufliche Kompetenz)}
+      \item \mbox{Englisch (flie{\ss}end)}
       \item \mbox{Deutsch (Grundkenntnisse)}
     \end{itemize}
   }{
     \begin{itemize}[leftmargin=1.2em,itemsep=0.2em,topsep=0.15em,parsep=0pt]
       \item \mbox{French (native)}
-      \item \mbox{English (full professional proficiency)}
+      \item \mbox{English (fluent)}
       \item \mbox{German (basic knowledge)}
     \end{itemize}
   }
@@ -180,6 +180,13 @@
   \vspace{0.5em}
 }
 
+\sidebartitle{\tr{Arbeitsweise}{Working Style}}
+{\small
+  \RaggedRight
+  \tr{Selbstorganisation, strukturierte Kommunikation in internationalen Remote-Teams, Teamarbeit, analytisches Denken, Qualit\"atsbewusstsein und Clean-Code-Fokus}
+     {Self-organization, clear structured communication in international remote teams, teamwork, analytical mindset, quality-minded clean-code focus}\par
+}
+
 }}
 
 \switchcolumn
@@ -192,7 +199,7 @@
 {\small
   \tr
         {\begin{itemize}[leftmargin=1.55em,labelsep=0.45em,itemsep=0.35em,topsep=0.05em,parsep=0pt]
-          \experiencecategory{Backend \& Plattform}
+          \experiencecategory{Backend}
           \item Entwicklung und Wartung von \textbf{WebSockets und REST-APIs} f\"ur Backendsysteme zur Unterst\"utzung der Ger\"ateinfrastruktur.
           \item Mitgestaltung eines \textbf{Queue getriebenen Over-the-Air (OTA) Update Systems} f\"ur tausende in Deutschland eingesetzte Ger\"ate.
           \item Erstellung und Wartung von \textbf{Erlang-Testsuiten} mit \textbf{Common Test} f\"ur Backend- und Tooling-Komponenten.
@@ -207,7 +214,7 @@
           \item Mitarbeit an \textbf{rebar4}, einem Major-Update des Erlang-Build-Tools rebar, durch Entfernung externer Abh\"angigkeiten.
         \end{itemize}}
         {\begin{itemize}[leftmargin=1.55em,labelsep=0.45em,itemsep=0.35em,topsep=0.05em,parsep=0pt]
-          \experiencecategory{Backend \& Platform}
+          \experiencecategory{Backend}
           \item Built and maintained \textbf{WebSockets and REST APIs} for backend systems supporting deployed device infrastructure.
           \item Co-designed a \textbf{queue driven Over-the-Air (OTA) update system} for thousands of devices deployed across Germany.
           \item Wrote and maintained \textbf{Erlang test suites} using \textbf{Common Test} for backend and tooling components.
@@ -244,6 +251,17 @@
 \end{tabularx}
 
 \sectiontitle{\tr{Publikationen}{Publications}}
+{\textcolor{Muted}{\small\mbox{2026}}\hspace{0.9em}\textbf{\textit{\href{https://www.grisp.org/blog/posts/2026-06-01-grisp-nano-sram}{GRiSP Nano: A First Descent into Internal SRAM}}}}\par
+\vspace{0.25em}
+{\color{Accent}\tr{Technischer Blogbeitrag (GRiSP)}{Technical blog post (GRiSP)}}\par
+\vspace{0.35em}
+{\small
+  \tr
+    {Erkl\"art die Verlagerung von GRiSP-Nano-Laufzeitcode in internes SRAM \"uber Bootloader-, Linker-Script-, MPU- und BSP-Anpassungen.}
+    {Explains relocating GRiSP Nano runtime code into internal SRAM through bootloader, linker-script, MPU, and BSP changes.}\par
+}
+\vspace{0.6em}
+
 {\textcolor{Muted}{\small\mbox{2023}}\hspace{0.9em}\textbf{\textit{Ultra-Wideband for Internet of Things}}}\par
 \vspace{0.25em}
 {\color{Accent}Master thesis (UCLouvain)}\par
